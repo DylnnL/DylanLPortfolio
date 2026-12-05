@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <title>Dylan's Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <header>
+            dylan.portfolio
+        </header>
+        <button class="navbar-toggle" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        
+        <!-- HOME -->
+        <section class="home" id="home">
+            <div class="container">
+                <h1 class="reveal">Hey there! I'm <span class="highlight">Dylan</span>.</h1>
+                <h1 class="reveal">I'am a Front-End Web Developer.</h1>
+                <p class="reveal">I specialize in front-end development with a focus<br>on clean design and user experience.</p>
+            </div>
+            <div class="contacts">
+                <a href="https://www.linkedin.com/in/dylan-lim-abb29b292/" class="icon-link">
+                    <img class="reveal" src="/Assets/linkedinlogo.svg" alt="LinkedIn">
+                </a>
+                <a href="https://github.com/DylnnL" class="icon-link">
+                    <img class="reveal" src="/Assets/githublogo.svg" alt="GitHub">
+                </a>
+                <a href="mailto:dylanlim388@gmail.com" class="icon-link email-link">
+                    <img class="reveal" src="/Assets/emaillogo.svg" alt="Email">
+                    <span class="email-tooltip">dylanlim388@gmail.com</span>
+                </a>
+                <a href="#" class="icon-link phone-link">
+                    <img class="reveal" src="/Assets/phonelogo.svg" alt="Phone">
+                    <span class="phone-tooltip">+62 81286969939</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="about" id="about">
+            <div class="about-container">
+                <!-- <div class="profile-section">
+                    <img src="/Assets/profile.png" alt="Dylan Lim" class="profile-image">
+                </div> -->
+                <div class="about-content">
+                    <h2 class="about-title reveal">About Me.</h2>
+                    <p class="about-subtitle reveal">Front-End Web Developer.</p>
+                    
+                    <div class="about-text reveal">
+                        <p>Hello, I'm Dylan Lim, a front-end developer with a passion for crafting beautiful, responsive, and highly functional web solutions. I specialize in creating innovative user interfaces and seamless user experiences that effectively bridge the gap between design and functionality.</p>
+                        
+                        <p>With a strong foundation in front-end frameworks such as HTML, CSS, JavaScript, and modern libraries, I focus on writing clean, efficient, and maintainable code. I’m driven by a desire to build intuitive digital experiences and consistently stay up-to-date with the latest technologies, design trends, and best practices. My goal is to deliver web applications that are not only visually appealing but also performance-driven and user-centric.</p>
+                    </div>
+                    
+                    <div class="education-section reveal">
+                        <h3 class="education-title">Education.</h3>
+                        <div class="education-content">
+                            <strong>Binus University</strong><br>
+                            Bachelor Degree in Computer Science  (2021-2025)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="skills" id="skills">
+            <div class="skills-container reveal">
+                <h2 class="skills-title reveal">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-item reveal" style="transition-delay: 0.1s;">
+                        <img src="/Assets/htmlicon.svg" alt="HTML" class="skill-icon">
+                        <span class="skill-name">HTML</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/cssicon.svg" alt="CSS" class="skill-icon">
+                        <span class="skill-name">CSS</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/jsicon.svg" alt="JavaScript" class="skill-icon">
+                        <span class="skill-name">JAVASCRIPT</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/laravelicon.svg" alt="Laravel" class="skill-icon">
+                        <span class="skill-name">LARAVEL</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/bootstrapicon.svg" alt="Bootstrap" class="skill-icon">
+                        <span class="skill-name">BOOTSTRAP</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/pythonicon.svg" alt="Python" class="skill-icon">
+                        <span class="skill-name">PYTHON</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/figmaicon.svg" alt="Figma" class="skill-icon">
+                        <span class="skill-name">FIGMA</span>
+                    </div>
+                    <div class="skill-item">
+                        <img src="/Assets/githubicon.svg" alt="GitHub" class="skill-icon">
+                        <span class="skill-name">GITHUB</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="projects" id="projects">
+            <div class="projects-container">
+                <h2 class="projects-title">Projects</h2>
+                
+                <div class="projects-list">
+                    <!-- First Project -->
+                    <div class="project-row reveal">
+                        <div class="project-image">
+                            <a href="https://dylnnl.github.io/Kanso/" target="_blank" rel="noopener">
+                                <img src="/Assets/kanso.svg" alt="KANSO Project">
+                            </a>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Kanso</h3>
+                            <p class="project-description">
+                                KANSO is a clothing store website that sells clothes 
+                                with oversize styles and simple designs. The website 
+                                is made with very minimalistic designs and easy navigation 
+                                through the website.
+                            </p>
+                            <div class="project-tech">
+                                <img src="/Assets/htmlicon.svg" alt="HTML5" class="tech-icon">
+                                <img src="/Assets/cssicon.svg" alt="CSS3" class="tech-icon">
+                                <img src="/Assets/jsicon.svg" alt="JavaScript" class="tech-icon">
+                                <img src="/Assets/bootstrapicon.svg" alt="Bootstrap" class="tech-icon">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Second Project -->
+                    <div class="project-row reverse reveal">
+                        <div class="project-image">
+                            <a href="https://dylnnl.github.io/NokaIII/" target="_blank" rel="noopener">
+                                <img src="/Assets/Nokahome.jpg" alt="NOKA III Project">
+                            </a>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">NOKA III</h3>
+                            <p class="project-description">
+                                NOKA III is a website for the game NOKA III which provides informations on the game, 
+                                such as charcaters, events and news.
+                            </p>
+                            <div class="project-tech">
+                                <img src="/Assets/htmlicon.svg" alt="HTML5" class="tech-icon">
+                                <img src="/Assets/cssicon.svg" alt="CSS3" class="tech-icon">
+                                <img src="/Assets/jsicon.svg" alt="JavaScript" class="tech-icon">
+                                <img src="/Assets/bootstrapicon.svg" alt="Bootstrap" class="tech-icon">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Third Project -->
+                    <div class="project-row reveal">
+                        <div class="project-image">
+                            <a href="https://dylnnl.github.io/knowuroffee/" target="_blank" rel="noopener">
+                                <img src="/Assets/coffeehome.jpg" alt="Know Ur Coffee Project">
+                            </a>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Know Ur Coffee</h3>
+                            <p class="project-description">
+                                Know Ur Coffee is a website primarily for information and knowledge about
+                                different types of coffees around the world and how to properly make and drink them in the best possible way.
+                            </p>
+                            <div class="project-tech">
+                                <img src="/Assets/htmlicon.svg" alt="HTML5" class="tech-icon">
+                                <img src="/Assets/cssicon.svg" alt="CSS3" class="tech-icon">
+                                <img src="/Assets/jsicon.svg" alt="JavaScript" class="tech-icon">
+                                <img src="/Assets/bootstrapicon.svg" alt="Bootstrap" class="tech-icon">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fourth Project -->
+                    <div class="project-row reverse reveal">
+                       <div class="project-image">
+                            <a href="https://buildingsegmentation.github.io/Rooftop-Building-Segmentation-SAM-2/" target="_blank" rel="noopener">
+                                <img src="/Assets/buildseg.png" alt="Building Segmentation Project">
+                            </a>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Building Segmentaion Project</h3>
+                            <p class="project-description">
+                                This project explores the use of the Segment Anything Model 2 (SAM-2) for rooftop segmentation in Southern Jakarta. The segmentation model was implemented using Python and machine learning, while the web-based interface was developed with HTML, CSS, and Bootstrap.
+                            </p>
+                            <div class="project-tech">
+                                <img src="/Assets/htmlicon.svg" alt="HTML5" class="tech-icon">
+                                <img src="/Assets/cssicon.svg" alt="CSS3" class="tech-icon">
+                                <img src="/Assets/pythonicon.svg" alt="Python" class="tech-icon">
+                                <img src="/Assets/bootstrapicon.svg" alt="Bootstrap" class="tech-icon">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
